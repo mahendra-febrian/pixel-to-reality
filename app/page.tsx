@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import Games from "@/components/Games";
 import Hero from "@/components/Hero";
 import Navbar from "@/components/Navbar";
+import MerchandiseSection from "@/components/MerchandiseSection";
 
 export default function Page() {
   return (
@@ -17,6 +18,7 @@ export default function Page() {
       <Hero />
       <About />
       <Games />
+      <MerchandiseSection />
       <Footer />
     </main>
   );
